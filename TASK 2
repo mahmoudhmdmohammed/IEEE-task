@@ -1,0 +1,13 @@
+mkdir ieee_cloud
+cd ieee_cloud
+touch welcome.sh
+nano welcome.sh
+"inside nano 
+{#!/bin/bash
+echo "welcome to IEEE Cloud Circle! "
+echo "Date: $(date)"}"
+chomd +x welcome.sh
+./welcome.sh
+
+
+
