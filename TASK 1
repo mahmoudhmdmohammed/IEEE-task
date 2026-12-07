@@ -1,1 +1,28 @@
-A
+ANSWER 
+
+Q1) Cloud computing is renting computing resources for example servers, storage and databases then you bay for your usage.
+
+- renting a server is more easier than having a physical one because renting has benefits like low cost , easy to scale and you don't have to worry about powering,cooling the server .
+
+
+Q2)
+1- I type www.google.com 
+2- The browser searching for the IP in cache
+if the IP isn't in the cache 
+3- the browser asks DNS for www.google.com IP 
+4- DNS sending the IP to the browser 
+5- browser opens a TCP connection with www.google.com 
+
+Q3) 
+-public IP IS global and ISP how give it to devices 
+-private IP is local and router how gives it to the devices
+- Every device on a local network should have a unique IP address because the router sending the packets using IP address. 
+
+Q4) because Linux is more lighter than windows ,it's open source OS and it's need is lower than windows for example windows needs more ram and cpu performance than Linux .
+
+Q5) 
+git is local control system running on the computer 
+ 
+github is website hosts git repositories and
+ adding  tools .
+
