@@ -1,0 +1,4 @@
+It's a technolgy that uses software to creat virtual versions of physical computing resources like servers and storage
+
+First the hypervisor splitting the hardware into isolated VMs
+Evrey VM has it's own virtual hardware and it's own OS
